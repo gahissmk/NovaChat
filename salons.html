@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NeoChat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- sidebar -->
+  <div class="sidebar">
+    <h2>💬 NeoChat</h2>
+    <button onclick="changeRoom()">+ Salon</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <!-- chat -->
+  <div class="chat">
+    <div class="header">
+      Salon : <span id="room"></span>
+    </div>
+    <div id="messages"></div>
+    <form id="form">
+      <input id="input" placeholder="Écris un message..." autocomplete="off">
+      <button>➤</button>
+    </form>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
